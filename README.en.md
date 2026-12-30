@@ -41,7 +41,7 @@ You need an up-to-date Microsoft Edge or Google Chrome, on a computer. **The int
 
 1. Download [`index.html`](index.html) (**Download raw file** button) and double-click it. Nothing to install.
 2. Connect an AI: paste your OpenAI, Groq, Gemini or Claude key and press **Probar IA** (Test AI). Each provider charges for its own usage.
-3. Write who you are and what you have done. PandaVoz uses it to prepare your answers.
+3. **Give it your context:** press **Agrega tu contexto** (Add your context) and load your experience, your projects and today's meeting. Here is the [step by step](docs/CONTEXTO.md#give-pandavoz-your-context), with a [template](ejemplos/plantilla-contexto.txt) and an [example](ejemplos/contexto-ejemplo.txt).
 4. Press **1. Preparar** (Prepare) and wait for "Listo" (Ready).
 5. Press **2. Escuchar la llamada** (Listen to the call), tell the others, and choose the meeting tab **with its audio**.
 6. Open the **3. Ventana flotante** (Floating window).
@@ -86,7 +86,7 @@ Everything lives in a single HTML file, with no server of its own. Details in [d
 - There is no PandaVoz server and no analytics. Audio and text go straight from your browser to the provider you choose.
 - Your key is erased when you close the tab, unless you tick "Recordar en esta PC" (Remember on this PC).
 - The call record is stored only in your browser, and you can delete it at any time.
-- **Never upload your key** to a repository, an issue or a screenshot.
+- **Never upload your key or your personal context** to a repository, an issue or a screenshot.
 
 ## Project status
 

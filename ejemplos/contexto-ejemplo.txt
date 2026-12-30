@@ -1,0 +1,21 @@
+SOBRE MÍ
+- Me llamo Ana y vivo en Santa Cruz, Bolivia.
+- Trabajo como desarrolladora web desde hace 3 años.
+- Mi inglés: leo bien, hablo poco.
+
+MI EXPERIENCIA
+- En una agencia pequeña, de 2023 a 2026: hice páginas y sistemas con React y Node. Bajé el tiempo de carga de la tienda principal de 6 a 2 segundos.
+
+MIS PROYECTOS
+- Reservas para un salón: los clientes llamaban por teléfono y se cruzaban las citas. Hice una app con React y Node. Lo difícil fue evitar dos reservas a la misma hora; lo resolví con una transacción en la base de datos.
+
+LA EMPRESA O REUNIÓN DE HOY
+- Hablo con Kylie, de una empresa que hace apps para tiendas pequeñas. Busca a alguien que sepa React y trabaje en equipo a distancia.
+
+RESPUESTAS QUE YA PREPARÉ
+- Si preguntan cuándo puedo empezar: en dos semanas.
+- Si preguntan por qué quiero cambiar: quiero trabajar en un equipo más grande y aprender.
+
+LO QUE NO DEBE DECIR
+- No digas que sé Go, porque todavía lo estoy aprendiendo.
+- No menciones el nombre de mis clientes.

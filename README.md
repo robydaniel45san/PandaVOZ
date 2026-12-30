@@ -41,7 +41,7 @@ Necesitas Microsoft Edge o Google Chrome actualizado, en computadora.
 
 1. Descarga [`index.html`](index.html) (botón **Download raw file**) y ábrelo con doble clic. No se instala nada.
 2. Conecta una IA: pega tu clave de OpenAI, Groq, Gemini o Claude y pulsa **Probar IA**. Cada proveedor cobra su uso aparte.
-3. Escribe quién eres y qué has hecho. PandaVoz usa esos datos para preparar tus respuestas.
+3. **Dale tu contexto:** pulsa **Agrega tu contexto** y carga tu experiencia, tus proyectos y la reunión de hoy. Aquí está el [paso a paso](docs/CONTEXTO.md), con una [plantilla](ejemplos/plantilla-contexto.txt) y un [ejemplo](ejemplos/contexto-ejemplo.txt).
 4. Pulsa **1. Preparar** y espera a que diga «Listo».
 5. Pulsa **2. Escuchar la llamada**, avisa a los demás y elige la pestaña de la reunión **con su audio**.
 6. Abre la **3. Ventana flotante**.
@@ -86,7 +86,7 @@ Todo vive en un solo archivo HTML, sin servidor propio. El detalle está en [doc
 - No hay servidor de PandaVoz ni estadísticas. El audio y el texto van directo de tu navegador al proveedor que elijas.
 - Tu clave se borra al cerrar la pestaña, salvo que marques «Recordar en esta PC».
 - El registro de la llamada se guarda solo en tu navegador, y puedes borrarlo cuando quieras.
-- **Nunca subas tu clave** a un repositorio, a un issue ni a una captura.
+- **Nunca subas tu clave ni tu contexto personal** a un repositorio, a un issue ni a una captura.
 
 Más detalles en [docs/PRIVACIDAD.md](docs/PRIVACIDAD.md).
 
