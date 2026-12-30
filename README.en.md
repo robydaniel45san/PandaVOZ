@@ -6,15 +6,15 @@ For people who have the experience, but don't speak the language yet.</p>
 <p align="center"><a href="README.md">Español</a> · <b>English</b></p>
 
 <p align="center">
-  <a href="docs/media/pandavoz-promo-en.mp4"><img src="docs/media/pandavoz-demo.gif" alt="A panda gets an interview in English, and PandaVoz shows the translation and what to answer" width="760"></a>
+  <img src="docs/media/pandavoz-demo.gif" alt="A panda gets an interview in English, and PandaVoz shows the translation and what to answer" width="760">
 </p>
 
-<p align="center">
-  <a href="docs/media/pandavoz-promo-en.mp4"><b>Watch the video (1 min)</b></a> ·
-  <a href="docs/media/pandavoz-como-se-usa-en.mp4"><b>How to use it (1:22)</b></a>
-</p>
+## Watch the video (1 min, sound on)
+
+https://github.com/user-attachments/assets/d5fd44e7-0b0e-425d-a0b2-7fb3f087c92f
 
 > The videos are in Spanish with English subtitles. They are a simulated demo, with synthetic voices and sample answers.
+> In high quality: [promo](docs/media/pandavoz-promo-en.mp4?raw=true) · [guide](docs/media/pandavoz-como-se-usa-en.mp4?raw=true).
 
 ## Why it exists
 
@@ -47,6 +47,10 @@ You need an up-to-date Microsoft Edge or Google Chrome, on a computer. **The int
 6. Open the **3. Ventana flotante** (Floating window).
 
 The meeting must run in a **browser tab**, not in the Teams or Zoom desktop app. It also works without a key, using your computer's voice recognition and prepared cards.
+
+### How to use it, step by step (1:22)
+
+https://github.com/user-attachments/assets/682e7bb9-319a-4bdf-ab16-480e14b8d83f
 
 ## How it works
 

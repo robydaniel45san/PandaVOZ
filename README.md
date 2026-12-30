@@ -6,15 +6,15 @@ Para quienes tienen la experiencia, pero todavía no hablan el idioma.</p>
 <p align="center"><b>Español</b> · <a href="README.en.md">English</a></p>
 
 <p align="center">
-  <a href="docs/media/pandavoz-promo-es.mp4"><img src="docs/media/pandavoz-demo.gif" alt="Un panda recibe una entrevista en inglés y PandaVoz le muestra la traducción y qué responder" width="760"></a>
+  <img src="docs/media/pandavoz-demo.gif" alt="Un panda recibe una entrevista en inglés y PandaVoz le muestra la traducción y qué responder" width="760">
 </p>
 
-<p align="center">
-  <a href="docs/media/pandavoz-promo-es.mp4"><b>Ver el video (1 min)</b></a> ·
-  <a href="docs/media/pandavoz-como-se-usa-es.mp4"><b>Cómo se usa (1:22)</b></a>
-</p>
+## Mira el video (1 min, con sonido)
+
+https://github.com/user-attachments/assets/531af3b8-09f9-4c97-9815-95bb35f97438
 
 > Los videos son una muestra simulada, con voces sintéticas y respuestas de ejemplo.
+> En alta calidad: [promo](docs/media/pandavoz-promo-es.mp4?raw=true) · [guía](docs/media/pandavoz-como-se-usa-es.mp4?raw=true).
 
 ## Por qué existe
 
@@ -47,6 +47,10 @@ Necesitas Microsoft Edge o Google Chrome actualizado, en computadora.
 6. Abre la **3. Ventana flotante**.
 
 La reunión tiene que estar en una **pestaña del navegador**, no en la aplicación de Teams o Zoom. Sin clave también funciona, con la voz de tu PC y tarjetas preparadas.
+
+### Cómo se usa, paso a paso (1:22)
+
+https://github.com/user-attachments/assets/e625a6ff-2515-4343-bc8f-38fcc8192096
 
 ## Cómo funciona
 
